@@ -1,0 +1,88 @@
+{
+  "input": {
+    "vertices": 33746,
+    "faces": 67531,
+    "classes": 4,
+    "base_class": 0,
+    "class_area_share": [
+      0.5602,
+      0.0125,
+      0.3246,
+      0.1026
+    ]
+  },
+  "colour_depth_mm": 1.6,
+  "nonbase_vertices": 23175,
+  "vertices_with_depth_reduced_for_thin_walls": 1979,
+  "border_edges_walled": 7981,
+  "solids": {
+    "class_0_base": {
+      "triangles": 75009,
+      "shells": 3,
+      "edges_not_shared_by_exactly_two_faces": 7,
+      "watertight": false,
+      "winding_consistent": true,
+      "volume_mm3": 76198.008,
+      "outer_surface_triangles": 24857
+    },
+    "class_1": {
+      "triangles": 5376,
+      "shells": 15,
+      "edges_not_shared_by_exactly_two_faces": 0,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 184.197,
+      "outer_surface_triangles": 1819
+    },
+    "class_2": {
+      "triangles": 63854,
+      "shells": 21,
+      "edges_not_shared_by_exactly_two_faces": 14,
+      "watertight": false,
+      "winding_consistent": true,
+      "volume_mm3": 6572.622,
+      "outer_surface_triangles": 26140
+    },
+    "class_3": {
+      "triangles": 40564,
+      "shells": 57,
+      "edges_not_shared_by_exactly_two_faces": 0,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 1556.28,
+      "outer_surface_triangles": 14715
+    }
+  },
+  "floor": {
+    "triangles": 42674,
+    "turned_inside_out_with_one_push_along_vertex_normals": 12063,
+    "turned_inside_out_with_advancing_layer": 0,
+    "slab_cells_with_negative_volume": 0,
+    "slab_cells_with_any_negative_tetrahedron": 0,
+    "slab_cells_with_zero_depth": 1071,
+    "zero_depth_cells_at_thin_walls_under_1mm": 224,
+    "depth_mm_area_weighted_mean": 1.136,
+    "share_of_coloured_area_with_depth_at_least_0.8_mm": 0.7515,
+    "share_of_coloured_area_with_depth_under_0.4_mm": 0.0891
+  },
+  "volume_mm3_original": 84508.64,
+  "volume_mm3_sum_of_solids": 84511.107,
+  "outer_surface": {
+    "vertices_bit_identical_to_input": true,
+    "outer_triangles_in_solids": 67531,
+    "triangles_in_input": 67531
+  },
+  "threemf": {
+    "file": "tiger_split.3mf",
+    "bytes": 2851096,
+    "mesh_objects": 4,
+    "components_in_assembly": 4,
+    "build_items": 1,
+    "parts_with_extruder": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4"
+    }
+  }
+}

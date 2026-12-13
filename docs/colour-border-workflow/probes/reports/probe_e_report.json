@@ -1,0 +1,99 @@
+{
+  "1_info": {
+    "exit_code": 0,
+    "size_x": "64.215149",
+    "size_y": "64.992840",
+    "size_z": "100.000000",
+    "min_x": "-32.107574",
+    "min_y": "-32.492153",
+    "min_z": "0.000000",
+    "max_x": "32.107574",
+    "max_y": "32.500687",
+    "max_z": "100.000000",
+    "number_of_facets": "184803",
+    "manifold": "no",
+    "non_manifold_edges": "9",
+    "non_manifold_vertices": "0",
+    "open_edges": "12",
+    "number_of_parts": "96",
+    "volume": "84510.523438"
+  },
+  "2_slice_plain_3mf": {
+    "exit_code": 156,
+    "bambu_studio_result": {
+      "return_code": -100,
+      "error_string": "Failed slicing the model. Please verify the slicing of all plates on Bambu Studio before uploading."
+    },
+    "messages": [
+      "grouping result does not cover filament 1 (old=4 new=1 used=4)",
+      "run found error, return -100, exit..."
+    ]
+  },
+  "3a_bambu_studio_converts_plain_3mf_to_its_own_project": {
+    "exit_code": 0,
+    "application_stamp": "BambuStudio-02.09.02.65",
+    "files_in_package": [
+      "[Content_Types].xml",
+      "3D/3dmodel.model",
+      "3D/_rels/3dmodel.model.rels",
+      "3D/Objects/object_1.model",
+      "Metadata/project_settings.config",
+      "Metadata/model_settings.config",
+      "Metadata/cut_information.xml",
+      "Metadata/slice_info.config",
+      "Metadata/filament_sequence.json",
+      "_rels/.rels"
+    ],
+    "project_setting_keys": 636,
+    "filament_colours_set_by_probe": [
+      "#F2F2F2",
+      "#101010",
+      "#F08A1C",
+      "#C8102E"
+    ]
+  },
+  "3b_slice_project_3mf_with_no_presets_on_the_command_line": {
+    "exit_code": 0,
+    "bambu_studio_result": {
+      "return_code": 0,
+      "error_string": "Success."
+    },
+    "parts_after_bambu_studio_saved_the_file": {
+      "colour_0": 1,
+      "colour_1": 2,
+      "colour_2": 3,
+      "colour_3": 4
+    },
+    "filaments_used": [
+      {
+        "id": 1,
+        "colour": "#F2F2F2",
+        "metres": 74.43
+      },
+      {
+        "id": 2,
+        "colour": "#101010",
+        "metres": 19.49
+      },
+      {
+        "id": 3,
+        "colour": "#F08A1C",
+        "metres": 34.26
+      },
+      {
+        "id": 4,
+        "colour": "#C8102E",
+        "metres": 32.28
+      }
+    ],
+    "layer_ranges_by_filament_set": {
+      "0 2": "344 345,489 490",
+      "0 1 2 3": "178 193,212 224,229 250,255 326,361 385",
+      "0 2 3": "16 177,194 211,225 228,251 254,327 343,346 360,386 488",
+      "0 3": "13 15",
+      "0": "0 12,491 499"
+    },
+    "layers": 500,
+    "filament_change_commands_in_gcode": 1098
+  }
+}

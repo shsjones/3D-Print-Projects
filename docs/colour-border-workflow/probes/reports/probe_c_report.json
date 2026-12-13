@@ -1,0 +1,55 @@
+{
+  "test_body": {
+    "vertices": 163842,
+    "faces": 327680,
+    "mean_edge_mm": 0.298,
+    "texture": "0.15 mm ripples, 3 mm wavelength, on one patch",
+    "noise_sigma_mm": 0.03
+  },
+  "taubin": {
+    "lambda": 0.6307,
+    "mu": -0.6732,
+    "k_pb": 0.1,
+    "steps": 10,
+    "displacement": "normal direction only"
+  },
+  "faces_before": 327680,
+  "faces_after": 327680,
+  "pinned_border_vertices": 1580,
+  "border_vertices_bit_identical": true,
+  "protected_texture_vertices": 14715,
+  "protected_vertices_bit_identical": true,
+  "free_vertices": 142320,
+  "max_move_anywhere_mm": 0.1214,
+  "max_sideways_move_mm": 0.0041,
+  "noise_rms_mm_in_smooth_area_before": 0.03,
+  "noise_rms_mm_in_smooth_area_after": 0.0101,
+  "texture_relief_rms_mm_in_patch_before": 0.081,
+  "texture_relief_rms_mm_in_patch_after": 0.081,
+  "volume_change_percent": 0.0055,
+  "controls": {
+    "without_mask_texture_relief_rms_mm_in_patch_after": 0.0724,
+    "without_normal_projection_max_sideways_move_mm": 0.0372,
+    "plain_laplacian_volume_change_percent": -0.18768
+  },
+  "detector": {
+    "band": "low-pass 0.45 mm minus low-pass 2.0 mm, normal component, local RMS over 3.0 mm",
+    "threshold_mm": 0.03,
+    "relief_rms_mm_inside_patch_p05_p50": [
+      0.0318,
+      0.0411
+    ],
+    "relief_rms_mm_outside_patch_p50_p99_max": [
+      0.015,
+      0.0267,
+      0.0342
+    ],
+    "patch_vertices": 12249,
+    "detected_vertices": 12237,
+    "recall": 0.9797,
+    "precision": 0.9806,
+    "patch_vertices_left_unprotected_after_growth": 0,
+    "share_of_surface_protected": 0.0898,
+    "share_of_surface_that_is_patch": 0.0748
+  }
+}
