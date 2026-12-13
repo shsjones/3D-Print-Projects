@@ -110,7 +110,7 @@ flowchart LR
     A3 -. runs .-> Pipeline
     Pipeline -- report.json per stage --> L[(Run ledger)]
     L --> D[Dashboard]
-    S7 --> O[Owner: look in Bambu Studio, print]
+    S7 --> O["Owner: look in Bambu Studio, print"]
 ```
 
 - Each stage is a command (`cbw generate`, `cbw blender`, `cbw split`, `cbw smooth`, `cbw export`, `cbw verify`, and `cbw run` for all of them). "cbw" stands for colour-border workflow.
