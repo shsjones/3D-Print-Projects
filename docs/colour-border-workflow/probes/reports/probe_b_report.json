@@ -1,0 +1,78 @@
+{
+  "print_height_mm": 100.0,
+  "mean_edge_mm": 0.978,
+  "variants": {
+    "a_per_face_labels": {
+      "faces": 51687,
+      "border_edges": 12604,
+      "border_length_mm": 10214.62,
+      "tooth_height_mm_mean": 0.3334,
+      "tooth_height_mm_p95": 0.8889,
+      "tooth_height_mm_max": 2.5601,
+      "turning_angle_deg_mean": 67.23,
+      "turning_deg_per_mm": 36.79
+    },
+    "b_label_cleanup": {
+      "faces": 51687,
+      "border_edges": 3988,
+      "border_length_mm": 3686.52,
+      "tooth_height_mm_mean": 0.2347,
+      "tooth_height_mm_p95": 0.702,
+      "tooth_height_mm_max": 1.9816,
+      "turning_angle_deg_mean": 38.18,
+      "turning_deg_per_mm": 39.75
+    },
+    "c1_whole_mesh_x4_refine": {
+      "faces": 206748,
+      "border_edges": 9906,
+      "border_length_mm": 4411.69,
+      "tooth_height_mm_mean": 0.1243,
+      "tooth_height_mm_p95": 0.3884,
+      "tooth_height_mm_max": 1.2325,
+      "turning_angle_deg_mean": 42.51,
+      "turning_deg_per_mm": 94.16
+    },
+    "c2_whole_mesh_x16_refine": {
+      "faces": 826992,
+      "border_edges": 22945,
+      "border_length_mm": 5024.31,
+      "tooth_height_mm_mean": 0.0631,
+      "tooth_height_mm_p95": 0.2093,
+      "tooth_height_mm_max": 0.6123,
+      "turning_angle_deg_mean": 45.98,
+      "turning_deg_per_mm": 208.82
+    },
+    "d_iso_contour_cut": {
+      "faces": 67531,
+      "border_edges": 7981,
+      "border_length_mm": 3411.37,
+      "tooth_height_mm_mean": 0.0624,
+      "tooth_height_mm_p95": 0.2019,
+      "tooth_height_mm_max": 1.0456,
+      "turning_angle_deg_mean": 25.5,
+      "turning_deg_per_mm": 58.32
+    },
+    "e_iso_cut_plus_slide": {
+      "faces": 67531,
+      "border_edges": 7981,
+      "border_length_mm": 3232.08,
+      "tooth_height_mm_mean": 0.0475,
+      "tooth_height_mm_p95": 0.1173,
+      "tooth_height_mm_max": 0.3087,
+      "turning_angle_deg_mean": 16.35,
+      "turning_deg_per_mm": 39.48
+    }
+  },
+  "surface_invariance": {
+    "original_vertices": 25824,
+    "original_vertices_bit_identical_after_cut": 25824,
+    "inserted_vertices": 7922,
+    "max_distance_of_inserted_vertex_from_its_host_edge_mm": 7.0531651743965264e-15,
+    "area_mm2_before": 19465.983665,
+    "area_mm2_after": 19465.983665,
+    "volume_mm3_before": 84508.639822,
+    "volume_mm3_after": 84508.639822,
+    "faces_before": 51687,
+    "faces_after": 67531
+  }
+}
