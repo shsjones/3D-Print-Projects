@@ -73,14 +73,16 @@ Nothing the brief asked for is dropped. The seams, the 2K to 4K texture and the 
 
 ### 2.4 Border engine
 
-Default: the native border cut probed in probe B. The add-on's Refine Borders stays available as `border_engine: t2fc_refine` and is always run as a comparison when the add-on is installed. Reasons for the default:
+**Owner decision, 2026-12-13: the engine of record is open.** The owner chooses between the native border cut and the add-on's Refine Borders after the first comparison report on his own models (O14). Both engines are built, and the choice is one setting, `border_engine`.
+
+Until then the native border cut probed in probe B is the working engine, because the cloud tasks need an engine that runs without the paid add-on. The add-on's Refine Borders is `border_engine: t2fc_refine`. The planner's reasons for recommending the native cut:
 
 - Measured tighter border at one twelfth of the faces.
 - No 16-colour cap.
 - Fully scripted today; the add-on's scripting route is unconfirmed.
 - The paid add-on cannot be placed in this public repository, so automated tests cannot depend on it.
 
-If the owner prefers the add-on to be the engine of record, that is one setting, and the comparison report shows what it costs on each model.
+The comparison report comes from tasks T15 and T17. For each reference model it shows both engines side by side: the border metrics, the face count, the sliced-layer pictures of the worst border spots, and the run time. The report needs the add-on on the tower (O4). If the add-on is not bought, there is nothing to compare and the native cut stays.
 
 ### 2.5 Regions and colours
 
@@ -454,7 +456,7 @@ These are the inputs only the owner can give. None blocks the tasks that run in 
 | O1 | Tower: operating system and version, processor, memory, graphics card, free disk space | Install method; mesh size limits | Cross-platform build; decide at T17 |
 | O2 | Which Claude client runs on the tower, and how you start it from the MacBook | Where the MCP sign-ins live; how a run is started | Claude Code over Tailscale SSH |
 | O3 | Is Blender installed on the tower, and which version? May a separate 5.2 LTS be installed beside it? | The stage uses its own copy and settings | Install a separate portable 5.2 LTS |
-| O4 | Do you own Texture to Filament Colors? If not, do you want it (29 USD)? | Cross-check and baseline. Not required. | Run without it; B6 shows "not run" |
+| O4 | Do you own Texture to Filament Colors? If not, do you want it (29 USD)? | Cross-check and baseline. Needed for the engine comparison in O14; the pipeline runs without it. | Run without it; B6 shows "not run" |
 | O5 | Confirm Meshy Pro (annual) and that Tripo Pro is a Tripo Studio subscription on a personal account. Will you sign in to both on the tower? | Tripo's MCP is for personal Studio accounts; the developer API is a different product | Meshy only until confirmed |
 | O6 | Printer model, nozzle size, how many filaments at once, and the filaments you keep loaded (brand, type, colour) | Presets, limits tied to nozzle width, final colour list | 0.4 mm nozzle, four filaments |
 | O7 | Colour depth: 1.6 mm shell by default, or deeper? | Show-through against filament use and purge | 1.6 mm, minimum 0.8 mm |
@@ -464,6 +466,7 @@ These are the inputs only the owner can give. None blocks the tasks that run in 
 | O11 | One part per colour class, or one part per region? | Size of the parts list in Bambu Studio | Per class |
 | O12 | The repository is public. Should the build live here? | The paid add-on, account details and your models must stay out either way | Code here; job folders and add-on kept out of git |
 | O13 | Credit cap per model before Claude must ask | Retries cost credits | 60 Meshy credits or 80 Tripo credits |
+| O14 | Border engine of record: native border cut or the add-on's Refine Borders. Deferred by the owner on 2026-12-13 until the comparison report on his models (T17). | Border quality, face count, and whether the add-on is required on the tower | Native cut as the working engine until decided |
 
 ## 11. Task assignments
 

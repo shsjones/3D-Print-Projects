@@ -197,10 +197,10 @@ T04, T09, T11 and T13 can start as soon as their single dependency is done and c
 
 ## T15 Add-on cross-check (B6)
 
-- **Goal.** Stage B6: run Texture to Filament Colors as cross-check, baseline and optional engine.
+- **Goal.** Stage B6: run Texture to Filament Colors as cross-check, baseline and second border engine. The owner has deferred the choice of engine of record (O14) until he sees both on his own models, so the add-on engine must be complete enough to run a whole job, not only a comparison.
 - **Inputs.** The owner's copy of the add-on (O4). Research log L-A1 to L-A8.
 - **Outputs.** Install into the stage's own Blender settings; operator names found by reading the add-on's source; palette set to the placeholders; the two runs in section 5.2; label agreement report; baseline painted 3MF for T14; `border_engine: t2fc_refine` setting; manual checklist as fallback if no scripting entry point exists.
-- **Acceptance.** With the add-on: agreement on the cut mesh at least 99% of area away from borders (V-LABEL, second part); the Refine Borders baseline is measured with the same border metric and face count and shown beside the native engine. Without the add-on: the stage records "not run" and the pipeline still completes.
+- **Acceptance.** With the add-on: agreement on the cut mesh at least 99% of area away from borders (V-LABEL, second part); the Refine Borders baseline is measured with the same border metric and face count and shown beside the native engine; a full job on the tiger completes with `border_engine: t2fc_refine`, with every gate reported as passed or failed and none skipped. Without the add-on: the stage records "not run" and the pipeline still completes.
 - **Evidence.** Agreement report; comparison table for the tiger and one owner model.
 - **Runs.** Tower only. **Depends on.** T08.
 - **Sufficiency.** Opus fits, but only on the tower and only once the add-on is bought. It cannot be done in the cloud because the add-on cannot be placed in a public repository. Whether a scripted route exists is unknown until the source is read; the fallback keeps the task completable either way.
@@ -219,9 +219,9 @@ T04, T09, T11 and T13 can start as soon as their single dependency is done and c
 
 - **Goal.** The workflow running on the owner's tower, end to end, on his reference models.
 - **Inputs.** O1 to O9. Reference models from O8.
-- **Outputs.** Install script and check command for the tower's operating system; sign-ins done by the owner; dashboard reachable over Tailscale from the MacBook; one new model through all seven steps by each available provider; the reference models through steps 3 to 7.
+- **Outputs.** Install script and check command for the tower's operating system; sign-ins done by the owner; dashboard reachable over Tailscale from the MacBook; one new model through all seven steps by each available provider; the reference models through steps 3 to 7; the engine comparison report for O14: each reference model run with both border engines, shown side by side with border metrics, face count, sliced-layer pictures of the worst border spots and run time.
 - **Acceptance.** Every gate passes on every reference model, or the failure is filed with evidence and returned to the planner. The owner opens each 3MF in Bambu Studio on the tower and on the MacBook and sees one part per colour with the right filaments. Credits spent are within the cap.
-- **Evidence.** Dashboard run board; evidence page per model; the owner's confirmation.
+- **Evidence.** Dashboard run board; evidence page per model; the engine comparison report; the owner's confirmation and his engine choice (O14), which the planner then writes into `PLAN.md` and the defaults.
 - **Runs.** Tower. **Depends on.** T15, T16.
 - **Sufficiency.** Opus fits as the installer and operator, working through the owner's Claude client on the tower. It depends on owner inputs that no model can supply. Problems found here that touch the design, not the install, come back to the planner.
 
